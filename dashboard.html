@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dash-bg">
+
+<h1 class="title">🏥 Hospital Dashboard</h1>
+
+<div class="container">
+
+    <h2>Patient Registration</h2>
+
+    <input type="text" id="name" placeholder="Patient Name">
+    <input type="number" id="age" placeholder="Age">
+    <input type="text" id="disease" placeholder="Disease">
+
+    <button onclick="addPatient()">Add Patient</button>
+
+    <h2>Patient List</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Disease</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="list"></tbody>
+    </table>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
+<div class="topbar">
+    🏥 Hospital Management System | Admin Panel
+</div>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Dashboard Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="app-bg">
+
+<div class="sidebar">
+    <h2>🏥 Hospital</h2>
+
+    <a href="#">🏠 Dashboard</a>
+    <a href="#">👨‍⚕️ Doctors</a>
+    <a href="#">🧑‍🤝‍🧑 Patients</a>
+    <a href="#">📅 Appointments</a>
+    <a href="#">📊 Reports</a>
+
+    <button class="logout">Logout</button>
+</div>
+
+<div class="main">
+
+    <h1>Welcome back, Admin 👋</h1>
+    <p>Here’s hospital status today</p>
+
+    <!-- CARDS -->
+    <div class="cards">
+        <div class="card">Total Patients <h2>125</h2></div>
+        <div class="card">Doctors <h2>18</h2></div>
+        <div class="card">Appointments <h2>23</h2></div>
+        <div class="card">Beds <h2>45</h2></div>
+    </div>
+
+    <!-- SEARCH -->
+    <div class="search-box">
+        <input type="text" placeholder="Search patient...">
+        <button>Search</button>
+    </div>
+
+    <!-- TABLE -->
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Disease</th>
+            <th>Action</th>
+        </tr>
+
+        <tr>
+            <td>Gopika</td>
+            <td>19</td>
+            <td>Fever</td>
+            <td><button class="del">Delete</button></td>
+        </tr>
+    </table>
+
+</div>
+
+</body>
+</html>

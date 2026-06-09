@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-bg">
+
+<h1>🏥 Hospital Management System</h1>
+
+<div class="container">
+
+    <h2>Patient Registration</h2>
+
+    <input type="text" id="name" placeholder="Patient Name">
+    <input type="number" id="age" placeholder="Age">
+    <input type="text" id="disease" placeholder="Disease">
+
+    <button onclick="addPatient()">Add Patient</button>
+
+    <h2>Patient List</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Disease</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="patientList"></tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital System Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+<div class="login-box">
+
+    <h1>🏥 Welcome</h1>
+    <p>Hospital Management System</p>
+
+    <input type="text" id="user" placeholder="Username">
+    <input type="password" id="pass" placeholder="Password">
+
+    <button onclick="login()">Login / Start</button>
+
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-bg">
+
+<div class="login-card">
+    <h1>🏥 Hospital Management</h1>
+
+    <input type="text" id="user" placeholder="Username">
+    <input type="password" id="pass" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+
+    <p>Default: admin / 1234</p>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>
